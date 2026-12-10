@@ -1,0 +1,8 @@
+# programe ajutătoare descărcate de build.ps1 (prea mari pentru git)
+bin/
+# rezultatele construirii
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc

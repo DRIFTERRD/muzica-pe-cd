@@ -1,0 +1,58 @@
+MUZICĂ PE CD - cum se folosește
+================================
+
+Pe ecran (Desktop) sunt două iconițe:
+
+  - „Muzică pe CD”   (mov, cu un CD)       -> descărcați melodii și le scrieți pe CD
+  - „Melodiile mele” (portocalie, cu Play) -> ascultați melodiile
+
+
+ASCULTAREA MELODIILOR
+În stânga sunt FOLDERELE: „Toate melodiile”, „Colinde”, „Cântări de Cina Domnului”...
+Faceți clic pe un folder, apoi dublu-clic pe o melodie. Melodiile trec singure, una după alta.
+
+Butoanele de jos, de la stânga la dreapta:
+  ⤮   Amestecă    - melodiile se cântă în altă ordine (butonul se colorează când e pornit)
+  ⏮   Înapoi      - melodia de dinainte
+  ▶/⏸ Pornește / Oprește
+  ⏭   Înainte     - melodia următoare
+  🔁  Repetă      - apăsați o dată: se repetă toate melodiile
+                   apăsați încă o dată: se repetă aceeași melodie (apare un „1”)
+                   apăsați încă o dată: fără repetare
+Pe bara mov puteți da clic ca să săriți la altă parte din melodie.
+
+
+FOLDERE
+- Folder nou: apăsați „+ Folder nou” (jos, sub foldere) și scrieți numele.
+- Mutarea unei melodii: clic DREAPTA pe melodie -> „Mută în folderul” -> alegeți folderul.
+- Clic DREAPTA pe un folder: îl puteți redenumi sau șterge.
+  (Dacă ștergeți un folder, melodiile NU se pierd: rămân în „Toate melodiile”.)
+
+
+DESCĂRCAREA UNEI MELODII
+1. Deschideți YouTube și găsiți melodia.
+2. Faceți clic o dată pe bara de adrese de sus (unde scrie https://www.youtube.com/...).
+3. Apăsați tastele Ctrl și C în același timp (asta copiază linkul).
+4. Mergeți în „Muzică pe CD” și apăsați butonul „Lipește”.
+5. La „Pune în folderul” alegeți folderul (de exemplu „Colinde”).
+6. Apăsați butonul mare „Descarcă melodia”.
+7. Așteptați până scrie „Gata!”. Melodia apare în folderul ales.
+
+
+SCRIEREA PE CD
+1. În „Muzică pe CD”, apăsați butonul „Scrie melodiile pe CD”.
+2. La „Din folderul” alegeți ce vreți pe CD (de exemplu doar „Colinde”, sau „Toate melodiile”).
+3. Debifați melodiile pe care NU le vreți (la început sunt bifate toate).
+4. Alegeți:
+   - „CD normal” - merge în orice CD player (încap cam 80 de minute, ~20 de melodii).
+   - „CD cu MP3” - încap peste 100 de melodii, dar merge doar pe aparatele
+     pe care scrie „MP3”.
+   Dacă nu sunteți sigură, alegeți „CD normal”.
+5. Puneți un CD GOL (scrie „CD-R” pe cutie) în calculator.
+6. Apăsați „Scrie CD-ul” și așteptați. NU scoateți discul până nu iese singur.
+
+
+IMPORTANT - PENTRU SIGURANȚĂ
+- Nu mai aveți nevoie de alte site-uri de descărcat muzică. Folosiți doar acest program.
+- Dacă un site vă cere să „instalați” ceva sau spune că aveți virus, închideți-l.
+- Programul se actualizează singur când are internet. Nu trebuie făcut nimic.
